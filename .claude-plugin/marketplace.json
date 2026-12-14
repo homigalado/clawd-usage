@@ -1,0 +1,8 @@
+{
+  "name": "clawd-usage",
+  "description": "Keeps the Clawd Usage display updated.",
+  "owner": { "name": "Clawd Usage" },
+  "plugins": [
+    { "name": "clawd-usage", "source": "./", "description": "Keeps the Clawd Usage display updated with this machine's Claude Code usage." }
+  ]
+}

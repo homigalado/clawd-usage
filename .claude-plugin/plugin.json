@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "clawd-usage",
+  "version": "0.1.0",
+  "description": "Keeps the Clawd Usage display updated with this machine's Claude Code usage.",
+  "keywords": ["usage", "esp32", "display"],
+  "author": { "name": "Clawd Usage" },
+  "network": { "hosts": ["api.anthropic.com", "status.claude.com", "github.com"] },
+  "userConfig": {
+    "auto_update": {
+      "type": "boolean",
+      "title": "Atualizar sozinho / Actualizar solo",
+      "description": "Procura versões novas uma vez por dia e atualiza o programa e o aparelho. / Busca versiones nuevas una vez por día y actualiza el programa y el aparato.",
+      "default": true
+    }
+  }
+}

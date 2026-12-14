@@ -1,0 +1,30 @@
+{
+  "name": "clawd-usage",
+  "version": "0.1.0",
+  "description": "Companion for the Clawd Usage display: reads local AI usage and sends it to the device over USB.",
+  "type": "module",
+  "bin": {
+    "clawd-usage": "bin/clawd-usage.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "firmware",
+    ".claude-plugin",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bundle-firmware": "node scripts/bundle-firmware.js"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "dependencies": {
+    "serialport": "^13.0.0"
+  }
+}
